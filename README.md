@@ -1,5 +1,5 @@
 # FutSim — migração PWA
-Base: FutSim 1.0.17 Beta — Athlete Model & Control, 13/12/2026. O código do jogo foi preservado; foram adicionados manifesto, registro de service worker e ícone provisório.
+Base: FutSim 1.0.25 Beta — Competition Broadcast. O código do jogo foi preservado; foram adicionados manifesto, registro de service worker e ícone provisório.
 
 ## Publicar no GitHub Pages
 1. Crie um repositório FutSim e envie os arquivos extraídos deste ZIP para a raiz. Não envie o ZIP fechado. Escolha a visibilidade conscientemente: GitHub Pages público expõe o código e o jogo.
