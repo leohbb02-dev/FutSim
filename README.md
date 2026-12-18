@@ -1,5 +1,6 @@
-# FutSim — migração PWA
-Base: FutSim 1.0.25 Beta — Competition Broadcast. O código do jogo foi preservado; foram adicionados manifesto, registro de service worker e ícone provisório.
+# FutSim 1.0.54 Beta — Central de Partidas
+
+Na Central de Partidas, abra a prévia dos próximos jogos ou consulte a súmula dos jogos encerrados.
 
 ## Publicar no GitHub Pages
 1. Crie um repositório FutSim e envie os arquivos extraídos deste ZIP para a raiz. Não envie o ZIP fechado. Escolha a visibilidade conscientemente: GitHub Pages público expõe o código e o jogo.
